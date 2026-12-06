@@ -4,8 +4,8 @@
 const CONFIG = {
   brand: "The Juice Pro",
   instagram: "juice_by_thejuicepro",
-  phone: "+233 00 000 0000",   // display format
-  whatsapp: "233000000000",    // digits only, country code first, no +
+  phone: "+233 54 670 5216",   // display format
+  whatsapp: "233546705216",    // digits only, country code first, no +
   currency: "GH₵"
 };
 
@@ -32,7 +32,10 @@ const links = [["index.html","Home","home"],["products.html","Products","product
 const page = document.body.dataset.page;
 $("#site-header").innerHTML = `
 <header class="top"><div class="wrap">
-  <a class="logo" href="index.html">${CONFIG.brand}</a>
+   <a class="logo" href="index.html">
+    <img src="images/logo.png" alt="The Juice Pro Logo">
+    <span>${CONFIG.brand}</span>
+  </a>
   <nav><ul class="nav" id="nav">${links.map(([h,t,k]) => `<li><a href="${h}" ${k===page?'aria-current="page"':""}>${t}</a></li>`).join("")}</ul></nav>
   <div class="row" style="align-items:center">
     <button class="cart-btn" id="open-cart" aria-label="Open basket">Basket (<span id="count">0</span>)</button>
